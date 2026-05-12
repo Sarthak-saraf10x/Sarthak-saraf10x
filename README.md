@@ -1,4 +1,4 @@
-# Hi, I'm Sarthak Saraf
+# Hi, I'm Sarthak.
 
 <!-- Top language -->
 ![Top Language: JavaScript](https://img.shields.io/badge/Top%20Language-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
